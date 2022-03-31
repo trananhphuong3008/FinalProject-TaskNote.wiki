@@ -1,5 +1,5 @@
-- [Architecture](# Architecture)
-- [Demo-WebSite](# Demo)
+- [Architecture](#Architecture)
+- [Demo-WebSite](#Demo)
 
 ##  Architecture
 You have probably heard of MEAN (MongoDB, Express, AngularJS, Node.js) or MERN (just swap Angular with React). It is a common web development stack that covers most of the technology involved in building an application.
