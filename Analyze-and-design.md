@@ -4,6 +4,7 @@
 
 
 ## Actor-System
+### Tên bảng 
 | STT | Tên | Ý Nghĩa|
 |---|---|---|
 | 1 | Post | Là bài viết được tạo bởi thành viên  |
