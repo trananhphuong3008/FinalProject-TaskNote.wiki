@@ -50,6 +50,9 @@ Requirement: Each Task  could be uploaded by one and only one member, and a memb
 
 
 ## ERD
++ Member(**Username**, password)
+
++ Task(**Title**,description, URL, Status)
 
   ![image](https://user-images.githubusercontent.com/75055731/161109141-dcfb025a-c68c-4c81-be9a-2286f467d166.png)
 -                                            Figure 3. ERD of task notes website
